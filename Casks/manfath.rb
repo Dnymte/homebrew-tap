@@ -1,6 +1,6 @@
 cask "manfath" do
-  version "1.0.0"
-  sha256 "0fc7e5d61236335fe7eac9b1054fed395e74c238dece53a665fcafcf62271644"
+  version "1.1.0"
+  sha256 "4ece15b1dd70da4d0868dc0e47d711c054f11aa87df13a7f359d13f586c0e619"
 
   url "https://github.com/Dnymte/manfath/releases/download/v#{version}/Manfath-#{version}.dmg",
       verified: "github.com/Dnymte/manfath/"
